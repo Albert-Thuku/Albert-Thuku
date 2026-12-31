@@ -6,8 +6,7 @@
 
 An aspiring dreamer, tech enthusiast and future founder. Solving real life problems one step at a time using a bunch of keys on a board.
 
-I study Informatics and Computer Science at Strathmore University (awaiting graduation) and I'm based in Nairobi, Kenya. During my internship at HelloDuty, I solo-built the **Phone by HelloDuty** app and published it on Google Play.
-
+I study Informatics and Computer Science at Strathmore University (awaiting graduation) and I'm based in Nairobi, Kenya.
 - 🔭 **Current Focus:** Exploring the depths of my mind's capabilities as I take up new challenges that the tech world has to offer
 - 🌱 **Learning & Exploration:** AWS cloud development and deployment, AI integration and system security.
 - ⚡ **Core Interests:** Cloud Infrastructure, Artificial Intelligence, Cybersecurity, Full Stack and Mobile Development.
