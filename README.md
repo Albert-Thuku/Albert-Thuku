@@ -8,7 +8,7 @@ An aspiring dreamer, tech enthusiast and future founder. Solving real life probl
 
 I study Informatics and Computer Science at Strathmore University (awaiting graduation) and I'm based in Nairobi, Kenya. During my internship at HelloDuty, I solo-built the **Phone by HelloDuty** app and published it on Google Play.
 
-- 🔭 **Current Focus:** Building my portfolio website and deploying Budget Buddy, an AI-powered finance and budgeting web app.
+- 🔭 **Current Focus:** Exploring the depths of my mind's capabilities as I take up new challenges that the tech world has to offer
 - 🌱 **Learning & Exploration:** AWS cloud development and deployment, AI integration and system security.
 - ⚡ **Core Interests:** Cloud Infrastructure, Artificial Intelligence, Cybersecurity, Full Stack and Mobile Development.
 
